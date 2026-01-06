@@ -15,50 +15,49 @@ Both applications are built using Dockerfiles and run successfully using Docker 
 A simple Next.js application containerized with Docker for easy deployment and development.
 
 ### Commands Used
-
 ```bash
-# Build the Docker image
 docker build -t nextjs-docker .
-
-# Run the container
 docker run -p 3000:3000 nextjs-docker
+```
 
-Screenshots
-Next.js running on localhost
-![Next.js Localhost](screenshots/nextjs-localhost.png)
+### Screenshots
 
-Docker Container (Next.js)
-![Next.js Docker-Container](screenshots/nextjs-container.png)
+![Next.js running on localhost](screenshots/nextjs-localhost.png)
 
-Docker Image (Next.js)
-![Next.js Docker-Image](screenshots/nextjs-image.png)
+![Docker Container (Next.js)](screenshots/nextjs-container.png)
 
-Part 2: FastAPI Docker
-Description
+![Docker Image (Next.js)](screenshots/nextjs-image.png)
+
+---
+
+## Part 2: FastAPI Docker
+
+### Description
 A simple FastAPI backend application containerized with Docker.
-Commands Used
-Bash# Build the Docker image
+
+### Commands Used
+```bash
 docker build -t fastapi-docker .
-
-# Run the container
 docker run -p 8000:8000 fastapi-docker
+```
 
-Screenshots
-FastAPI running on localhost
-![Fast-API Localhost](screenshots/fastapi-localhost.png)
+### Screenshots
 
-Docker Container (FastAPI)
-![Fast-API Docker-Container](screenshots/fastapi-container.png)
+![FastAPI running on localhost](screenshots/fastapi-localhost.png)
 
-Docker Image (FastAPI)
-![Fast-API Docker-Image](screenshots/fastapi-image.png)
+![Docker Container (FastAPI)](screenshots/fastapi-container.png)
 
-Tools & Technologies Used
+![Docker Image (FastAPI)](screenshots/fastapi-image.png)
 
-Docker & Docker Desktop
-Next.js (Node.js)
-FastAPI (Python)
-Git & GitHub
+---
 
-Author
+## Tools & Technologies Used
+- Docker & Docker Desktop
+- Next.js (Node.js)
+- FastAPI (Python)
+- Git & GitHub
+
+---
+
+## Author
 Huriya Syed
